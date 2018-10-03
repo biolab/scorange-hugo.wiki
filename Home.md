@@ -1,4 +1,4 @@
-Welcome to the orange3 wiki!
+# Welcome to the scOrange wiki!
 
 ## Blog guidelines
 
